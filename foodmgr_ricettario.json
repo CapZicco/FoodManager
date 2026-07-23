@@ -1,0 +1,38 @@
+{
+    "Namelaka alla fragole": {
+        "Categoria": "Dolce",
+        "Porzioni": 7,
+        "Ingredienti": {
+            "Acqua": {
+                "Qta Netta": 9.5,
+                "Unita": "g/ml",
+                "Costo Reale \u20ac": 0.0
+            },
+            "Cioccolato Bianco": {
+                "Qta Netta": 185.0,
+                "Unita": "g/ml",
+                "Costo Reale \u20ac": 2.498
+            },
+            "Latte UHT": {
+                "Qta Netta": 105.0,
+                "Unita": "g/ml",
+                "Costo Reale \u20ac": 0.13
+            },
+            "Gelatina": {
+                "Qta Netta": 2.0,
+                "Unita": "g/ml",
+                "Costo Reale \u20ac": 0.056
+            },
+            "Panna fresca": {
+                "Qta Netta": 210.0,
+                "Unita": "g/ml",
+                "Costo Reale \u20ac": 0.754
+            },
+            "Fragole fresche": {
+                "Qta Netta": 130.0,
+                "Unita": "g/ml",
+                "Costo Reale \u20ac": 0.422
+            }
+        }
+    }
+}

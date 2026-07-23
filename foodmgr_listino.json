@@ -1,0 +1,37 @@
+{
+    "Acqua": {
+        "Prezzo": 0.0,
+        "Unita": "kg",
+        "Scarto": 0.0
+    },
+    "Cioccolato Bianco": {
+        "Prezzo": 13.5,
+        "Unita": "kg",
+        "Scarto": 0.0
+    },
+    "Fragole fresche": {
+        "Prezzo": 2.6,
+        "Unita": "kg",
+        "Scarto": 20.0
+    },
+    "Gelatina": {
+        "Prezzo": 28.0,
+        "Unita": "kg",
+        "Scarto": 0.0
+    },
+    "Latte UHT": {
+        "Prezzo": 1.24,
+        "Unita": "l",
+        "Scarto": 0.0
+    },
+    "Panna fresca": {
+        "Prezzo": 3.59,
+        "Unita": "l",
+        "Scarto": 0.0
+    },
+    "Zucchero semolato": {
+        "Prezzo": 0.75,
+        "Unita": "kg",
+        "Scarto": 0.0
+    }
+}
